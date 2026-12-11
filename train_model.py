@@ -11,7 +11,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
 
 FEATURES = ["temperature", "vibration", "pressure", "rpm", "current"]
-MODEL_PATH = os.getenv("MODEL_PATH", "/app/models/failure_model.joblib")
+MODEL_PATH = os.getenv("MODEL_PATH", "models/failure_model.joblib")
 RANDOM_STATE = 42
 
 def generate_historical_data(n_samples=12000, seed=RANDOM_STATE):
